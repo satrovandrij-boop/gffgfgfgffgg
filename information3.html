@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Україна</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+        }
+
+        h1 {
+            color: #0057b7;
+        }
+
+        .author {
+            margin-top: 20px;
+            font-size: 24px;
+            color: #ffcc00;
+            animation: move 3s infinite alternate;
+        }
+
+        @keyframes move {
+            from {
+                transform: translateX(-50px);
+            }
+            to {
+                transform: translateX(50px);
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Україна</h1>
+
+    <!-- Музика -->
+    <audio autoplay loop>
+        <source src="1.mp3" type="audio/mpeg">
+        Ваш браузер не підтримує аудіо.
+    </audio>
+
+    <!-- Карта України -->
+    <img src="Карта України.jpg" alt="Карта України" usemap="#ukraine-map" width="900">
+
+    <!-- Карта посилань -->
+    <map name="ukraine-map">
+        <!-- Київська область (приблизні координати) -->
+        <area shape="circle"
+              coords="470,300,25"
+              href="https://uk.wikipedia.org/wiki/Київська_область"
+              target="_blank"
+              alt="Київська область">
+    </map>
+
+    <!-- Анімація автора -->
+    <div class="author">
+        Андрій Шатров, 10 клас
+    </div>
+
+</body>
+</html>
+
